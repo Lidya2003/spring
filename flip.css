@@ -1,0 +1,128 @@
+#p1{
+    background-color: white;
+    border: none;
+    height: 80px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+body{
+    background-color: aliceblue;
+}
+#p2{
+    border: none;
+    background-color: white;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#pc2{
+    border: none;
+    height: 80%;
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+#pc3{
+    border: none;
+    height: 80%;
+    width: 35%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+#pc1{
+    border: none;
+    height: 80%;
+    width: 15%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#icon{
+    border: none;
+    height: 80%;
+    width: 23%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#content{
+    border: 2px solid black;
+    height: 70%;
+    width: 11%;
+}
+
+#image{
+    border: 2px solid rgb(87, 19, 221);
+    height: 80%;
+    width: 100%;
+}
+
+#title{
+    border: 2px solid rgb(87, 19, 221);
+    height: 18%;
+    width: 100%;
+}
+
+#search{
+    border: none;
+    height: 80%;
+    width: 12%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#input{
+    border: none;
+    height: 80%;
+    width: 80%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#pc1>img{
+   height: 100%;
+   width: 80%;
+}
+
+input{
+    height: 90%;
+    width: 100%;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(224, 224, 249);
+    font-size: medium;
+}
+
+input:hover{
+    height: 90%;
+    width: 100%;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(224, 224, 249);
+    font-size: medium;
+    text-decoration: none;
+}
+
+#icon:hover{
+    border: none;
+    height: 80%;
+    width: 23%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+    border-radius: 8px;
+}
